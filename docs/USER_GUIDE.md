@@ -75,7 +75,7 @@ Thermodynamic tier only. There are no kinetics, nucleation, antiscalant, colloid
   - a BibTeX entry.
 
   Each has a **Copy** button. If the browser blocks clipboard access (some browsers restrict it for files opened from disk), the text is selected so you can press Ctrl+C (Cmd+C on macOS). `CITATION.cff` in the release folder holds the same metadata in machine-readable form.
-  - The Zenodo DOI has not been reserved yet. Until it is, the citation shows "[Zenodo DOI pending; reserved DOI to be inserted upon reservation]" and no invented DOI. No article DOI or journal is needed to cite the software.
+  - The software DOI is https://doi.org/10.5281/zenodo.25851983 (Zenodo, v1.2.0-rc2). No article DOI or journal is needed to cite the software.
   - Exported CSV, JSON and PNG files carry a short citation line.
 - **Licence.** The original software code is released under the **MIT License** (`LICENSE`). It is free for academic, personal, commercial, industry and government use, modification, redistribution and further development, with no permission needed. Keep the copyright and licence notice in redistributed copies.
   - The licence does not cover third-party data: these keep their original licences (`THIRD_PARTY_AND_DATA_ATTRIBUTION.md`).

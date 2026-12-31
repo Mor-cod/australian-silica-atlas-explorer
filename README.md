@@ -2,7 +2,7 @@
 
 An offline, portable interactive map of thermodynamic silica-limited water recovery for 72,453 measured Australian groundwater sites. It is a companion to a manuscript in preparation on silica scaling in Australian groundwater desalination.
 
-> **Status: release candidate v1.2.0-rc2, not a public release.** Do not distribute or deposit until the steps under *Release status* are complete.
+> **Version 1.2.0-rc2** · DOI [10.5281/zenodo.25851983](https://doi.org/10.5281/zenodo.25851983) · [Download ZIP](release/downloads/Australian_Silica_Atlas_Explorer_v1.2.0-rc2.zip) · [Download single HTML](release/downloads/Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html)
 
 > **What it provides.** The Explorer estimates thermodynamic silica-limited water recovery from measured groundwater chemistry: the recovery at which amorphous silica (SiO₂(am)) reaches saturation along a closed-system reverse-osmosis concentration path, under the selected temperature and scenario assumptions. Methods, assumptions and interpretation limits are described in **About & methods** and `docs/USER_GUIDE.md`.
 
@@ -27,12 +27,14 @@ An offline, portable interactive map of thermodynamic silica-limited water recov
 <sub>Screenshots from the v1.2.0-rc2 build, using the bundled release data.</sub>
 
 ## Start
-1. Unzip `Australian_Silica_Atlas_Explorer_v<version>.zip`.
+1. Download and unzip [`Australian_Silica_Atlas_Explorer_v1.2.0-rc2.zip`](release/downloads/Australian_Silica_Atlas_Explorer_v1.2.0-rc2.zip).
 2. Open `index.html` in a current web browser: Chrome, Edge, Firefox or Safari, on Windows, macOS or Linux.
 
 The application runs offline directly from `file://`, with no installation; all code and data are bundled.
 
-**Single-file alternative:** open `Australian_Silica_Atlas_Explorer_v<version>_single.html`. This one file (about 35 MB) contains the whole application and data.
+**Single-file alternative:** download and open [`Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html`](release/downloads/Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html). This one file (about 35 MB) contains the whole application and data.
+
+SHA-256 checksums: [`release/downloads/SHA256SUMS`](release/downloads/SHA256SUMS).
 
 ## Contents
 | Path | Content |
@@ -90,10 +92,6 @@ This work used the Kunanyi high-performance computing system of the Tasmanian Pa
 
 **Additional scientific references.** PHREEQC 3 databases `phreeqc.dat`, `pitzer.dat` (USGS, public domain; Parkhurst & Appelo 2013; Appelo 2015), used to compute the model outputs. Digitised literature values (Sugita et al. 1998; Sugita & Yamamoto 1999; Koo 2002; Mustafa 2007), used for model validation in the companion work only and cited there.
 
-## Release status
-1. **Zenodo software record and DOI.** The software is to be cited through its version-specific Zenodo software record. The DOI has not been reserved yet; until it is, the citation shows "[Zenodo DOI pending; reserved DOI to be inserted upon reservation]".
-2. **Public release.** This release candidate is not yet published. Public visibility, a GitHub release and the Zenodo deposit follow the corresponding author's final confirmation.
-
 ## How to cite
 <!-- CITATION:BEGIN (generated from citation.json by build/citation.py; do not edit by hand) -->
 
@@ -101,9 +99,7 @@ If you use this software or its scientific outputs (maps, exported data, figures
 
 **Software (primary citation):**
 
-> Jamshidi, M., & Yates, B. F. (2026). Australian Silica Atlas Explorer (version 1.2.0-rc2) [Computer software]. Zenodo. DOI: [Zenodo DOI pending; reserved DOI to be inserted upon reservation]
-
-The Zenodo DOI has not been reserved yet. The reserved DOI will replace the placeholder above upon reservation; no DOI is shown until then.
+> Jamshidi, M., & Yates, B. F. (2026). Australian Silica Atlas Explorer (version 1.2.0-rc2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25851983
 
 **Related work (optional context, not required):**
 

@@ -25,7 +25,7 @@ check("NT DEPWS: CC BY 4.0 with the custodian's attribution statement; no 'versi
       all("version not stated" not in v for v in shipped.values())
       and "Supplied by the Department of Environment and Natural Resources. Copyright Northern Territory Government." in shipped["THIRD_PARTY_AND_DATA_ATTRIBUTION.md"])
 check("README: authors and credits, AI-assistance declaration, acknowledgements, release status; no internal build paths",
-      all(h in shipped["README.md"] for h in ("## Authors and credits", "## AI-assistance declaration", "## Acknowledgements", "## Release status"))
+      all(h in shipped["README.md"] for h in ("## Authors and credits", "## AI-assistance declaration", "## Acknowledgements"))
       and "/u/" not in shipped["README.md"] and "## Rebuild from source" not in shipped["README.md"])
 nt = rd("NOTICE.md")
 check("NOTICE: licence scope separates code from third-party data and model outputs",

@@ -7,9 +7,10 @@ Metadata and documentation only. The scientific data bundle, the recovery calcul
 - **NT DEPWS data licence:** CC BY 4.0 (NTLIS metadata record 2DBCB7711FC106B6E040CD9B0F274EFE), with the custodian's attribution statement.
 - **Documentation:** concise README with screenshots, AI-assistance statement, acknowledgements and release status; NOTICE, About panel and technical documentation tidied.
 - **Tests:** release-metadata checks for creators, ORCIDs, NT attribution and README sections; the browser test captures the default view.
+- **Published** 2026-12-31: GitHub release `v1.2.0-rc2` and Zenodo software record, DOI 10.5281/zenodo.25851983 (concept DOI 10.5281/zenodo.25851982). Release binaries: `release/downloads/`.
 
 ## 1.2.0-rc1 (2026-12-19), release candidate
-- **Citation (updated 2026-12-31):** the primary citation is the version-specific Zenodo software record (DOI pending); the companion manuscript is optional related work. `CITATION.cff`, `js/citation.js`, BibTeX and the README block are generated from `citation.json`.
+- **Citation (updated 2026-12-31):** the primary citation is the version-specific Zenodo software record; the companion manuscript is optional related work. `CITATION.cff`, `js/citation.js`, BibTeX and the README block are generated from `citation.json`.
 - README *Data sources and attribution* section added.
 
 Fixes display and documentation defects found in a review of v1.1.0. The scientific values are unchanged: the data bundle was rebuilt from the same validated inputs and every shared column is identical to `atlas_sites.csv` to float32 precision. v1.1.0 and v1.0.0 are untouched in their own folders.

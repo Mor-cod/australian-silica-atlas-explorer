@@ -1,6 +1,6 @@
 # CITATION.cff generated from citation.json by build/citation.py. Do not edit by hand.
 cff-version: 1.2.0
-message: "If you use this software or its scientific outputs in a publication, please cite this software version using its version-specific Zenodo software record (Zenodo DOI pending; reserved DOI to be inserted upon reservation). The companion manuscript in preparation is optional related work and is not required."
+message: "If you use this software or its scientific outputs in a publication, please cite this software version using its version-specific Zenodo software record (DOI 10.5281/zenodo.25851983). The companion manuscript in preparation is optional related work and is not required."
 type: software
 title: "Australian Silica Atlas Explorer"
 version: "1.2.0-rc2"
@@ -24,7 +24,8 @@ authors:
     given-names: "Brian F."
     orcid: "https://orcid.org/0000-0001-9663-3301"
     affiliation: "School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia"
-# doi: [Zenodo DOI pending; reserved DOI to be inserted upon reservation]
+doi: "10.5281/zenodo.25851983"
+url: "https://github.com/Mor-cod/australian-silica-atlas-explorer"
 references:
   - type: article
     title: "[Companion manuscript in preparation]"

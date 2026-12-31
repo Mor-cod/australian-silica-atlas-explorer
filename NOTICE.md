@@ -16,7 +16,7 @@ The software licence does **not** relicense third-party material. Each item keep
 | Material | Licence | Where |
 |---|---|---|
 | Groundwater hydrochemistry, boundaries and temperature data from which `data/` is derived | the custodians' licences (CC BY 4.0, CC BY 3.0 AU, CC0 1.0) | `THIRD_PARTY_AND_DATA_ATTRIBUTION.md` |
-| Model outputs computed by the project and bundled in `data/` (recovery, probabilities, attributions, flags) | CC BY 4.0, with attribution to this software (version-specific Zenodo software record; DOI pending until reserved) | `THIRD_PARTY_AND_DATA_ATTRIBUTION.md` |
+| Model outputs computed by the project and bundled in `data/` (recovery, probabilities, attributions, flags) | CC BY 4.0, with attribution to this software (version-specific Zenodo software record, doi:10.5281/zenodo.25851983) | `THIRD_PARTY_AND_DATA_ATTRIBUTION.md` |
 | Third-party software libraries | none are bundled. The application has no external code, fonts or map tiles | — |
 
 When redistributing the data bundle, keep `THIRD_PARTY_AND_DATA_ATTRIBUTION.md` with it.
@@ -28,11 +28,9 @@ This is an independent software project of the authors. Both authors are affilia
 
 For users, the MIT License terms in `LICENSE` are the complete terms for the code. There are no further restrictions or permission requirements.
 
-**Release status:** release candidate, not yet published; the Zenodo software DOI is pending (README, *Release status*).
-
 ## 4. Citation (requested, not a licence condition)
 If you use the software or its scientific outputs (maps, exported data, figures) in a publication, please cite the **version-specific Zenodo software record** of the version you used. This citation is self-contained; no other citation is required.
-- **Zenodo DOI: pending.** Until it is reserved, the citation shows "[Zenodo DOI pending; reserved DOI to be inserted upon reservation]".
+- **DOI:** https://doi.org/10.5281/zenodo.25851983 (this version); concept DOI for all versions: https://doi.org/10.5281/zenodo.25851982.
 - The companion manuscript in preparation may be cited as optional contextual related work; it is not required.
 
 See `CITATION.cff`, the README, or **How to cite** in the application.

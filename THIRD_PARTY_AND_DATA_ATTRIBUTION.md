@@ -4,7 +4,7 @@
 Each part of the release keeps its own licence:
 - **Original software code** (`index.html`, `css/`, `js/`, `build/`, `tests/`): MIT License (`LICENSE`).
 - **Third-party data** from which `data/` is derived: the original licences in the table below.
-- **Model outputs computed by the project** (recovery, probabilities, attributions, flags in `data/`): CC BY 4.0, with attribution to this software (version-specific Zenodo software record; DOI pending until reserved).
+- **Model outputs computed by the project** (recovery, probabilities, attributions, flags in `data/`): CC BY 4.0, with attribution to this software (version-specific Zenodo software record, doi:10.5281/zenodo.25851983).
 
 The MIT License does not relicense any third-party material. See `NOTICE.md`.
 
