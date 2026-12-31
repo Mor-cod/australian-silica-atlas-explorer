@@ -1,0 +1,166 @@
+{
+ "passed": 32,
+ "failed": [],
+ "tests": [
+  {
+   "test": "site count = 72,453",
+   "ok": true,
+   "detail": "72453"
+  },
+  {
+   "test": "site ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "site order matches atlas_sites.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column lat identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column lon identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column SiO2 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column Ca identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column Mg identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column CaMg identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column pH identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column I_feed identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column R identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column R_p10 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column R_p90 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column R_F1 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column unc identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column dRdT identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column P75 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column P90_F1 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "column dR_rem50 identical to atlas source (float32)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "R equals P3 atlas rec_mem_med for every site",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "coordinates finite and inside Australia (112\u2013154.5\u00b0E, 44.5\u20139.5\u00b0S)",
+   "ok": true,
+   "detail": "(-43.50831604003906, -10.134899139404297, 113.53618621826172, 153.6125030517578)"
+  },
+  {
+   "test": "P(supersat) non-decreasing with target recovery (MC property)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "probabilities within [0,1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "p10 <= median <= p90",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "unc = p90 - p10 (to 1e-4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "silica removal 25% never lowers recovery (paired MC gain >= 0)",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "test": "silica removal 50% never lowers recovery (paired MC gain >= 0)",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "test": "silica removal 75% never lowers recovery (paired MC gain >= 0)",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "test": "SI grid shape = (n, 8 T, 8 CF)",
+   "ok": true,
+   "detail": "[72453, 8, 8]"
+  },
+  {
+   "test": "central path vs MC median: p95 |\u0394| < 0.05",
+   "ok": true,
+   "detail": "{'mean': 0.0004, 'p95_abs': 0.01, 'median_abs': 0.0009, 'n_gt_0p1': 600, 'n_gt_0p2': 167, 'max_abs': 0.772, 'share_multi_sample_among_gt_0p1': 0.963, 'median_p90_minus_p10_among_gt_0p1': 0.38, 'share_central_within_p10_p90': 1.0, 'n_checked': 72453}"
+  },
+  {
+   "test": "boundaries present (>= 8 polygons)",
+   "ok": true,
+   "detail": "187"
+  }
+ ]
+}

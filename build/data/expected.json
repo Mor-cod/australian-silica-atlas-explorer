@@ -1,0 +1,38 @@
+{
+ "n": 72453,
+ "by_state": {
+  "NSW": 5989,
+  "NT": 12195,
+  "QLD": 25927,
+  "SA": 4110,
+  "TAS": 112,
+  "VIC": 732,
+  "WA": 23388
+ },
+ "by_region": {
+  "WA Pilbara": 2442,
+  "WA Goldfields": 2824,
+  "WA Wheatbelt": 1681,
+  "Kiwirrkurra area": 11,
+  "NT Central Australia": 5648,
+  "SA Far North / GAB": 1167,
+  "QLD Bowen": 4263,
+  "QLD Surat": 5294
+ },
+ "median_R_by_region": {
+  "WA Pilbara": 0.4711499810218811,
+  "WA Goldfields": 0.23359999060630798,
+  "WA Wheatbelt": 0.580299973487854,
+  "Kiwirrkurra area": 0.0,
+  "NT Central Australia": 0.529449999332428,
+  "SA Far North / GAB": 0.5250999927520752,
+  "QLD Bowen": 0.5231000185012817,
+  "QLD Surat": 0.6167500019073486
+ },
+ "median_R_national": 0.6259999871253967,
+ "filter_SiO2_20_60_pH_ge_7p5": 23577,
+ "filter_metal_sensitive": 3075,
+ "filter_metal_has_data": 39001,
+ "filter_Tmeasured": 1662,
+ "filter_QLD_and_R_lt_0p75": 19052
+}

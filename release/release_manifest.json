@@ -1,0 +1,263 @@
+{
+ "application": "Australian Silica Atlas Explorer",
+ "version": "1.2.0-rc2",
+ "license_code": "MIT",
+ "license_data": "source licences (THIRD_PARTY_AND_DATA_ATTRIBUTION.md); project model outputs CC BY 4.0",
+ "affiliation": "Independent software project of the authors. The University of Tasmania (School of Natural Sciences, Chemistry, Hobart, Australia) is named solely as both authors' academic affiliation; this does not imply ownership or endorsement by the University of Tasmania, and no University of Tasmania grant funded the project.",
+ "created_utc": "2026-12-31T22:35:12.756836Z",
+ "entry_point": "index.html",
+ "single_file": "Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html",
+ "n_files": 50,
+ "files": [
+  {
+   "path": "Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html",
+   "bytes": 35563530,
+   "sha256": "f0d2cf3f536a69d86a0c914cf590a907ea96ab37dce6917d7086f4e0a2b1023e"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 7785,
+   "sha256": "ee39916a982e4d28fe25397110c4f0ea8f8a46818b0d53ce77f1676a8c4b5872"
+  },
+  {
+   "path": "CITATION.cff",
+   "bytes": 1738,
+   "sha256": "2df1466a72e255e80b187169b354838a3c5bab888d22c181c9ab54229fd5699f"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1073,
+   "sha256": "7cc6238319aacdeed0b7c568841926185722a45db04bd2d13766b247655dbb86"
+  },
+  {
+   "path": "NOTICE.md",
+   "bytes": 3072,
+   "sha256": "729d6aca3f49b6a96262cffe3e86e625117ad822fa3700b80c0f5e7d0b0c7281"
+  },
+  {
+   "path": "README.md",
+   "bytes": 12604,
+   "sha256": "ba62a73ad540fdf35d7dfbd17537f82729a282df5b0ce61ace47303dc01c0af6"
+  },
+  {
+   "path": "THIRD_PARTY_AND_DATA_ATTRIBUTION.md",
+   "bytes": 6590,
+   "sha256": "0df721baaff6fd9bbe213eca1e5b430dd32769228216e0a80ae259270a786181"
+  },
+  {
+   "path": "VERSION",
+   "bytes": 10,
+   "sha256": "623fb6896e8dd310e973bd4b242330755262f3b17eacebfcf2d1f8442b5e203b"
+  },
+  {
+   "path": "citation.json",
+   "bytes": 3396,
+   "sha256": "c8d4318171faa48a1bb27e95cf3ac43c674e3ab4903a3b57f66b986855102ebe"
+  },
+  {
+   "path": "index.html",
+   "bytes": 7558,
+   "sha256": "67bd956b06ed04a3ce656c4998b30848cbf0bd027b7f5eb655aaeb64c6590ca8"
+  },
+  {
+   "path": "tests/benchmark.cjs",
+   "bytes": 6272,
+   "sha256": "4ee776f91ad1713236bcb275106508f924aabffce9c17eb585b97de5d83e64c9"
+  },
+  {
+   "path": "tests/browser_test.cjs",
+   "bytes": 13206,
+   "sha256": "05853215fecbd86bde5065cc29c458b8ae8a721d3679ce22b2daf36049adfc07"
+  },
+  {
+   "path": "tests/test_core.cjs",
+   "bytes": 5249,
+   "sha256": "962bf9f12b3ea3825e82d6a7be648b236d3813c1c8f0f98a82099a515289696c"
+  },
+  {
+   "path": "tests/test_data.py",
+   "bytes": 5306,
+   "sha256": "80104646261e45b4d2de40261de12fd08230c2dc7441cc1486237629b429590c"
+  },
+  {
+   "path": "tests/test_release_meta.py",
+   "bytes": 8072,
+   "sha256": "423aed2c9ea7f76e93eeee5a43aef5c867754b36437a06e6a96006c93470ed64"
+  },
+  {
+   "path": "tests/fixtures/atlas_check.json",
+   "bytes": 251,
+   "sha256": "7b8eb772cb8b64d319eba9683a424940e2285d556d945a0959cf44eec0b1c7a6"
+  },
+  {
+   "path": "tests/fixtures/expected.json",
+   "bytes": 893,
+   "sha256": "960c0065a449c25cbbc1c197bf307c562cb90f1dbc9136c509fd7b228e9d13b2"
+  },
+  {
+   "path": "tests/fixtures/prep_report.json",
+   "bytes": 5466,
+   "sha256": "2c27e23356a554924072454cdd00519f365e2506504a2088b9cb79d906069b66"
+  },
+  {
+   "path": "tests/fixtures/reference.json",
+   "bytes": 176691,
+   "sha256": "23faa7addff4be18894b68eb2914f8b6196425a82129ab977ec50f86be8b41a1"
+  },
+  {
+   "path": "tests/fixtures/test_data_report.json",
+   "bytes": 3587,
+   "sha256": "3f87d2e465df576718597dbe1f72b7dd3c729e0179f5b923f5bee599decde912"
+  },
+  {
+   "path": "release_extras/test_reports/benchmark_report_v1.1.0.json",
+   "bytes": 781,
+   "sha256": "4d6cf11efede77d3169c8a9f4ab3681847a97536b21079325b1fabca962c6b45"
+  },
+  {
+   "path": "release_extras/test_reports/browser_test_report.json",
+   "bytes": 3620,
+   "sha256": "39d0faf9da0c150f2e807748e446ad603595ec64554d445b9c25520d879ffc3c"
+  },
+  {
+   "path": "release_extras/test_reports/test_core_report.json",
+   "bytes": 4032,
+   "sha256": "3fc44fd0758275ed26c39fbf58ade762119fc3b8353e1bbe58bf643a545de678"
+  },
+  {
+   "path": "release_extras/test_reports/test_data_report.json",
+   "bytes": 3587,
+   "sha256": "3f87d2e465df576718597dbe1f72b7dd3c729e0179f5b923f5bee599decde912"
+  },
+  {
+   "path": "release_extras/test_reports/test_release_meta_report.json",
+   "bytes": 3232,
+   "sha256": "6a66557fd78efc31bf3245be91c8e89d3565da4a628951fb0b8e1c98ea938f3e"
+  },
+  {
+   "path": "release_extras/screenshots/00_default_opening_view.png",
+   "bytes": 267814,
+   "sha256": "d1ab15f55577920d50a6f1966e1b8c9b6b0fbd893718fa3214ac2585b9cc4694"
+  },
+  {
+   "path": "release_extras/screenshots/01_national_P75_light.png",
+   "bytes": 262361,
+   "sha256": "412c08ce8f27c7be1d9ef704d75f9c9aab78a57efde7ad754f143bf082267da4"
+  },
+  {
+   "path": "release_extras/screenshots/02_region_sites_inspector.png",
+   "bytes": 343824,
+   "sha256": "dfee8e616e2ea1f330513770acb33cf7e0dbb84e67b7e06f0b407f981fed6c72"
+  },
+  {
+   "path": "release_extras/screenshots/03_charts.png",
+   "bytes": 299120,
+   "sha256": "7ccc6681a5691d3b6fde5d62a0c69c2713ccf94d270035da98aad60958e3bcad"
+  },
+  {
+   "path": "release_extras/screenshots/04_compare_original_vs_50pct_removal.png",
+   "bytes": 318671,
+   "sha256": "e1002eda01b78379b4ef741ae2e2e566e9ffa9745b61a727e466f5753039a7a0"
+  },
+  {
+   "path": "release_extras/screenshots/05_export_example.png",
+   "bytes": 377995,
+   "sha256": "7ebc8c82b581f66f755952a667cc1110374a9c7d3a0368ae64bbfd101d484c8f"
+  },
+  {
+   "path": "release_extras/screenshots/06_dark_secondary_control.png",
+   "bytes": 240222,
+   "sha256": "88095325255de8d2c9d3e4f367b767cbc79cc1dfb521e0a58d0c06c0f6181ea8"
+  },
+  {
+   "path": "release_extras/screenshots/07_about_methods.png",
+   "bytes": 363671,
+   "sha256": "afb917953eac7a9e3be01e9ca8f13490db36f1d23199b494bab61a39c1668c77"
+  },
+  {
+   "path": "release_extras/screenshots/08_how_to_cite.png",
+   "bytes": 356480,
+   "sha256": "7fbd95106f7cf68ebdbde99bf6f4c8e6132553ad398acd5826763fb010281418"
+  },
+  {
+   "path": "js/about.js",
+   "bytes": 13979,
+   "sha256": "e951a202be7937ee0142c5ff8c52e1fa50c907711848e07e59cc247bb170f4c4"
+  },
+  {
+   "path": "js/app.js",
+   "bytes": 50018,
+   "sha256": "e24da63b6956b187df36f60db9292b850e1ed110fe0de254f1447b4ce23dc74a"
+  },
+  {
+   "path": "js/charts.js",
+   "bytes": 9809,
+   "sha256": "044b506a4c1d1c77482e7837dffdfcc13173a2cbafa7552888a9604f99b66a87"
+  },
+  {
+   "path": "js/citation.js",
+   "bytes": 3638,
+   "sha256": "a2cef91e25c75ddcccdae223fbd870d0330e2e9264405ab3f8438790daac7f6f"
+  },
+  {
+   "path": "js/core.js",
+   "bytes": 10551,
+   "sha256": "d4d96dae9ad1443f243160fb7b1266387646a3099e229e308df8999533ac9ec8"
+  },
+  {
+   "path": "js/map.js",
+   "bytes": 12599,
+   "sha256": "e5f0585bd21fc8931cedff88ad3b6abaf8a8db12f9b1c93a5acd2faecfbc11bf"
+  },
+  {
+   "path": "css/app.css",
+   "bytes": 9202,
+   "sha256": "e9cb1cb973b0c3cc3ec8390d0163b18311494cb83e17da6d78779b52ec2b2154"
+  },
+  {
+   "path": "docs/ARCHITECTURE_AND_VALIDATION.md",
+   "bytes": 4212,
+   "sha256": "652dc673c19150ae22e7566da7e3452f4103a4a8777dafa7edee4b3b00820505"
+  },
+  {
+   "path": "docs/USER_GUIDE.md",
+   "bytes": 8795,
+   "sha256": "b59f600d2bf8e1c5a756a312bd66c77ac70e80c9e6f501155848617a6f66dc6d"
+  },
+  {
+   "path": "data/boundaries.js",
+   "bytes": 204059,
+   "sha256": "26f7e74b547780011da7b2d961354320b2067f8e7125e583b2238714388f6b66"
+  },
+  {
+   "path": "data/build_info.js",
+   "bytes": 5674,
+   "sha256": "425fad377b6a4a42e55eae06c21ed2254075a16588e56312218bf1a734438c68"
+  },
+  {
+   "path": "data/sigrid.js",
+   "bytes": 12365370,
+   "sha256": "6b9b37c3d2f66bd5fa96e99a7c80222c7f18a247c44318b0e17573132ebd2a20"
+  },
+  {
+   "path": "data/sites.js",
+   "bytes": 22871276,
+   "sha256": "de963cd516b64c92ec1d6e4a629dc030fc0790662c3352a5e3b07e27e63a683a"
+  },
+  {
+   "path": "build/build.py",
+   "bytes": 7289,
+   "sha256": "65017e2f79c5f0791ac3b9f5595d26c29093bfdd9aed7d8b33393455a2610ac4"
+  },
+  {
+   "path": "build/citation.py",
+   "bytes": 8312,
+   "sha256": "e99779372206711156ef36c14ba44c2030d26796d654e9536c906fa71c80189f"
+  },
+  {
+   "path": "build/prepare_data.py",
+   "bytes": 18246,
+   "sha256": "05c4f3f35631c6127f032bcc6c2aa4b6b0302c0ec8668a62cdad1df4755d50e5"
+  }
+ ]
+}

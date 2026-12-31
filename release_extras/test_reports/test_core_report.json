@@ -1,0 +1,201 @@
+{
+ "passed": 39,
+ "failed": [],
+ "tests": [
+  {
+   "test": "site count",
+   "ok": true,
+   "detail": "72453"
+  },
+  {
+   "test": "recovery function reproduces Python p3_aggregate.recover on 2400 scenario cases (|Δ| < 1e-5)",
+   "ok": true,
+   "detail": "2.220446049250313e-16"
+  },
+  {
+   "test": "Albers projection round-trip (< 1e-6°) for all sites",
+   "ok": true,
+   "detail": "6.039613253960852e-14"
+  },
+  {
+   "test": "no filter passes all sites",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "state filter NSW",
+   "ok": true,
+   "detail": "5989 vs 5989"
+  },
+  {
+   "test": "state filter NT",
+   "ok": true,
+   "detail": "12195 vs 12195"
+  },
+  {
+   "test": "state filter QLD",
+   "ok": true,
+   "detail": "25927 vs 25927"
+  },
+  {
+   "test": "state filter SA",
+   "ok": true,
+   "detail": "4110 vs 4110"
+  },
+  {
+   "test": "state filter TAS",
+   "ok": true,
+   "detail": "112 vs 112"
+  },
+  {
+   "test": "state filter VIC",
+   "ok": true,
+   "detail": "732 vs 732"
+  },
+  {
+   "test": "state filter WA",
+   "ok": true,
+   "detail": "23388 vs 23388"
+  },
+  {
+   "test": "region filter WA Pilbara",
+   "ok": true,
+   "detail": "2442 vs 2442"
+  },
+  {
+   "test": "region filter WA Goldfields",
+   "ok": true,
+   "detail": "2824 vs 2824"
+  },
+  {
+   "test": "region filter WA Wheatbelt",
+   "ok": true,
+   "detail": "1681 vs 1681"
+  },
+  {
+   "test": "region filter Kiwirrkurra area",
+   "ok": true,
+   "detail": "11 vs 11"
+  },
+  {
+   "test": "region filter NT Central Australia",
+   "ok": true,
+   "detail": "5648 vs 5648"
+  },
+  {
+   "test": "region filter SA Far North / GAB",
+   "ok": true,
+   "detail": "1167 vs 1167"
+  },
+  {
+   "test": "region filter QLD Bowen",
+   "ok": true,
+   "detail": "4263 vs 4263"
+  },
+  {
+   "test": "region filter QLD Surat",
+   "ok": true,
+   "detail": "5294 vs 5294"
+  },
+  {
+   "test": "range filter SiO2 20–60 & pH ≥ 7.5",
+   "ok": true,
+   "detail": "23577 vs 23577"
+  },
+  {
+   "test": "metal-sensitive filter",
+   "ok": true,
+   "detail": "3075"
+  },
+  {
+   "test": "metal has-data filter",
+   "ok": true,
+   "detail": "39001"
+  },
+  {
+   "test": "measured-T filter",
+   "ok": true,
+   "detail": "1662"
+  },
+  {
+   "test": "combined state + recovery filter",
+   "ok": true,
+   "detail": "19052"
+  },
+  {
+   "test": "national median recovery equals Python",
+   "ok": true,
+   "detail": "0.6259999871253967 vs 0.6259999871253967"
+  },
+  {
+   "test": "regional median recovery WA Pilbara",
+   "ok": true,
+   "detail": "0.4711499959230423 vs 0.4711499810218811"
+  },
+  {
+   "test": "regional median recovery WA Goldfields",
+   "ok": true,
+   "detail": "0.23359999805688858 vs 0.23359999060630798"
+  },
+  {
+   "test": "regional median recovery WA Wheatbelt",
+   "ok": true,
+   "detail": "0.580299973487854 vs 0.580299973487854"
+  },
+  {
+   "test": "regional median recovery Kiwirrkurra area",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "test": "regional median recovery NT Central Australia",
+   "ok": true,
+   "detail": "0.529449999332428 vs 0.529449999332428"
+  },
+  {
+   "test": "regional median recovery SA Far North / GAB",
+   "ok": true,
+   "detail": "0.5250999927520752 vs 0.5250999927520752"
+  },
+  {
+   "test": "regional median recovery QLD Bowen",
+   "ok": true,
+   "detail": "0.5231000185012817 vs 0.5231000185012817"
+  },
+  {
+   "test": "regional median recovery QLD Surat",
+   "ok": true,
+   "detail": "0.6167500019073486 vs 0.6167500019073486"
+  },
+  {
+   "test": "missing values decode as null (Al sparse)",
+   "ok": true,
+   "detail": "60580"
+  },
+  {
+   "test": "scenario domain refuses T 50 °C",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "scenario domain refuses 80 % removal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "no extrapolation beyond CF 10 (r = 0.95)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "colour scale endpoints = ramp endpoints",
+   "ok": true,
+   "detail": "rgb(205,226,251) rgb(13,54,107)"
+  },
+  {
+   "test": "full-dataset scenario evaluation < 2 s (Node)",
+   "ok": true,
+   "detail": "32 ms"
+  }
+ ]
+}

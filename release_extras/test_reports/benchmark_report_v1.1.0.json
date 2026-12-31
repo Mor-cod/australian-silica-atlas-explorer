@@ -1,0 +1,23 @@
+{
+ "browser": "153.0.8010.12",
+ "n_sites": 72453,
+ "canvas_app": {
+  "render_aggregated_ms": 20.16499999910593,
+  "render_all_72453_sites_ms": 280.97000000178815,
+  "pan_frame_ms": 21.436666666467985,
+  "scenario_recompute_ms": 17.7,
+  "filter_apply_ms": 22.630000001192094,
+  "load_to_ready_ms": 1047
+ },
+ "maplibre": {
+  "first_render_ms": 2112.800000011921,
+  "pan_frame_ms_median": 69.5,
+  "load_to_first_render_wall_ms": 4898
+ },
+ "leaflet": {
+  "first_render_ms": 488.09999999403954,
+  "pan_frame_ms_median": 236.90000000596046,
+  "load_to_first_render_wall_ms": 8016
+ },
+ "note": "Headless Chromium; WebGL via SwiftShader (software) penalises MapLibre relative to GPU desktops. MapLibre renders only Web Mercator (no Albers equal-area); Leaflet holds one object per site."
+}

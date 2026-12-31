@@ -1,0 +1,37 @@
+# CITATION.cff generated from citation.json by build/citation.py. Do not edit by hand.
+cff-version: 1.2.0
+message: "If you use this software or its scientific outputs in a publication, please cite this software version using its version-specific Zenodo software record (Zenodo DOI pending; reserved DOI to be inserted upon reservation). The companion manuscript in preparation is optional related work and is not required."
+type: software
+title: "Australian Silica Atlas Explorer"
+version: "1.2.0-rc2"
+date-released: "2026-12-31"
+license: "MIT"
+abstract: "Offline, portable interactive atlas of thermodynamic silica-limited reverse-osmosis water recovery for 72,453 measured Australian groundwater sites (amorphous-silica saturation tier; not kinetic scaling risk)."
+keywords:
+  - "silica scaling"
+  - "reverse osmosis"
+  - "groundwater"
+  - "desalination"
+  - "Australia"
+  - "hydrochemistry"
+  - "atlas"
+authors:
+  - family-names: "Jamshidi"
+    given-names: "Morteza"
+    orcid: "https://orcid.org/0000-0001-5025-7670"
+    affiliation: "School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia"
+  - family-names: "Yates"
+    given-names: "Brian F."
+    orcid: "https://orcid.org/0000-0001-9663-3301"
+    affiliation: "School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia"
+# doi: [Zenodo DOI pending; reserved DOI to be inserted upon reservation]
+references:
+  - type: article
+    title: "[Companion manuscript in preparation]"
+    status: "in-preparation"
+    authors:
+      - family-names: "Jamshidi"
+        given-names: "Morteza"
+      - family-names: "Yates"
+        given-names: "Brian F."
+    notes: "Optional contextual related work; not required for citing this software."

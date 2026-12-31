@@ -1,0 +1,127 @@
+{
+ "passed": 24,
+ "failed": [],
+ "author_placeholders": 0,
+ "tests": [
+  {
+   "test": "LICENSE is the standard MIT text with copyright and permission notice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "LICENSE claims no institutional copyright",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "NT DEPWS: CC BY 4.0 with the custodian's attribution statement; no 'version not stated' left",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "README: authors and credits, AI-assistance declaration, acknowledgements, outstanding approvals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "NOTICE: licence scope separates code from third-party data and model outputs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "NOTICE: independent project; University of Tasmania named as affiliation only; no ownership/endorsement or funding claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "creators: no placeholders; each has a valid ORCID URL; both appear in CITATION.cff",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "NOTICE: unrestricted use incl. commercial, no permission, citation requested not required",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CITATION.cff: cff-version 1.2.0, this version, MIT, software is the primary citation (no preferred-citation), journal only as in citation.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CITATION.cff: software DOI only if reserved in citation.json (otherwise a commented placeholder, never a value)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CITATION.cff: companion manuscript only as optional related work; no article DOI/year/volume unless present in citation.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "js/citation.js generated for this version",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "article citation shows no invented details",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "article DOI in app equals citation.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "software citation: Zenodo record; reserved DOI if present, else the explicit placeholder and no invented DOI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "software DOI in app equals citation.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "README: licence, data sources and attribution, How to cite block (generated), affiliation without endorsement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "attribution file: licence scope section",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "user guide: How to cite, licence and affiliation section",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "application: How to cite button, dialog and citation script",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "About panel: How to cite and software licence/affiliation sections",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "no journal named anywhere while citation.json leaves it unconfirmed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "test": "single HTML embeds citation metadata and the How to cite UI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "release manifest lists LICENSE, NOTICE.md, CITATION.cff, citation.json",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

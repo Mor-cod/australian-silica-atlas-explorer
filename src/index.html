@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Australian Silica Atlas Explorer</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="loading" class="loading">Loading the Australian Silica Atlas (72,453 measured sites)…</div>
+<header class="topbar">
+  <div class="brand"><strong>Australian Silica Atlas Explorer</strong><span class="tagline">Thermodynamic SiO<sub>2</sub>(am) saturation tier · not kinetic scaling risk or operational membrane limits</span></div>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search region, state, site ID or “lat, lon”" list="searchlist" aria-label="Search">
+    <datalist id="searchlist"></datalist>
+    <button id="btnReset" title="Reset view">Reset view</button>
+    <button id="btnCompare" aria-pressed="false" title="Side-by-side comparison">Compare</button>
+    <div class="menu"><button id="btnExport">Export ▾</button>
+      <div class="menu-list" id="exportMenu">
+        <button data-exp="png">Current map (PNG)</button><button data-exp="csv">Filtered data (CSV)</button>
+        <button data-exp="site">Selected site (CSV)</button><button data-exp="regions">Regional summary (CSV)</button>
+        <button data-exp="scenario">Scenario settings (JSON)</button></div></div>
+    <button id="btnTheme" title="Light/dark mode">Light/dark</button>
+    <button id="btnFull" title="Fullscreen">Full screen</button>
+    <button id="btnCite" class="primary" title="How to cite this software (version-specific Zenodo software record)">How to cite</button>
+    <button id="btnAbout">About &amp; methods</button>
+  </div>
+</header>
+<main class="layout">
+  <aside id="left" class="panel left">
+    <button class="collapse" data-target="left" title="Collapse panel">‹</button>
+    <section class="sec"><h2>Map layer</h2>
+      <select id="layer" aria-label="Map layer"></select>
+      <div id="layerInfo" class="note"></div>
+      <label class="row">Display <select id="dispMode"><option value="auto">auto (aggregate when zoomed out)</option><option value="aggregate">aggregated cells</option><option value="sites">individual sites</option></select></label>
+      <label class="row">Colour scale <span><input id="scaleMin" type="number" step="any" class="num"> – <input id="scaleMax" type="number" step="any" class="num"></span></label>
+      <button id="scaleReset" class="small">Default scale</button>
+      <div id="scaleWarn" class="warn" role="alert" hidden></div>
+    </section>
+    <section class="sec"><h2>Scenario explorer</h2>
+      <p class="note">Re-evaluates the P3 recovery function on each site's central SI grid. Only validated domains: T 10–45 °C, silica removal 0–75 %, concentration polarisation 1.00–1.20, membrane concentration factor β/(1 − r) ≤ 10. Monte Carlo layers exist only for their precomputed scenarios and sample β 1.14–1.20.</p>
+      <label class="row">Temperature <select id="sTmode"><option value="F3">F3 design-minimum (membrane)</option><option value="F1">F1 direct feed</option><option value="fixed">fixed temperature</option></select></label>
+      <label class="row" id="sTrow">Fixed T <span><input id="sT" type="range" min="10" max="45" step="0.5" value="25"> <output id="sTo">25 °C</output></span></label>
+      <label class="row">Silica removal <span><input id="sF" type="range" min="0" max="75" step="1" value="0"> <output id="sFo">0 %</output></span></label>
+      <label class="row">Conc. polarisation β <span><input id="sB" type="range" min="1.00" max="1.20" step="0.01" value="1.17"> <output id="sBo">1.17</output></span></label>
+      <div id="scnNote" class="note" hidden></div>
+      <label class="row">Target recovery <span><input id="sR" type="range" min="30" max="90" step="1" value="75"> <output id="sRo">75 %</output></span></label>
+      <div id="scnWarn" class="warn" hidden></div>
+    </section>
+    <section class="sec"><h2>Filters <button id="clearFilters" class="small">Clear all</button></h2>
+      <div id="filters"></div>
+      <div id="filterCount" class="note"></div>
+    </section>
+  </aside>
+  <section class="mapwrap">
+    <div id="maps" class="maps">
+      <div class="mapbox" id="boxA"><div class="maptitle" id="titleA"></div><canvas id="mapA"></canvas><div class="legend" id="legendA"></div></div>
+      <div class="mapbox" id="boxB" hidden><div class="maptitle" id="titleB"></div><canvas id="mapB"></canvas><div class="legend" id="legendB"></div>
+        <div class="compare-ctl">Right map: <select id="layerB"></select> <label><input type="checkbox" id="bScn"> own scenario</label>
+          <span id="bScnCtl" hidden>removal <input id="bF" type="range" min="0" max="75" step="1" value="50"><output id="bFo">50 %</output>
+          T <select id="bTmode"><option value="F3">F3</option><option value="F1">F1</option><option value="fixed">fixed</option></select><input id="bT" type="range" min="10" max="45" step="0.5" value="25"><output id="bTo">25 °C</output></span></div></div>
+    </div>
+    <div class="statusbar"><span id="coords">lon –, lat –</span><span id="viewInfo"></span><span class="attr"><a href="#" id="citeLink">How to cite</a> · code MIT · data: source licences · Boundaries © Commonwealth of Australia (ABS) (CC BY 4.0) · hydrochemistry: GA, SA DEW, NT DEPWS, QLD DNRM (BA Programme)/OGIA, NSW, CSIRO (CC BY; changes made) · groundwater-T prior: Benz et al. 2024 (CC0) · air T: SILO (CC BY 4.0)</span></div>
+    <div id="tooltip" class="tooltip" hidden></div>
+  </section>
+  <aside id="right" class="panel right">
+    <button class="collapse" data-target="right" title="Collapse panel">›</button>
+    <nav class="tabs"><button data-tab="site" class="on">Site</button><button data-tab="stats">Statistics</button><button data-tab="charts">Charts</button></nav>
+    <div class="tab" id="tab-site"><div id="site" class="note">Click a site on the map (zoom in to see individual sites). Aggregated cells show the median of the measured sites they contain; click a cell to zoom in.</div></div>
+    <div class="tab" id="tab-stats" hidden><div id="stats"></div></div>
+    <div class="tab" id="tab-charts" hidden>
+      <h3>Distribution of the current layer <small>(filtered sites in view)</small></h3><div class="chart"><canvas id="chHist"></canvas></div>
+      <h3>Scatter <select id="scX"></select> vs <select id="scY"></select></h3><div class="chart"><canvas id="chScatter"></canvas></div>
+      <h3>Regional comparison <small>(median and interquartile range)</small></h3><div class="chart tall"><canvas id="chRegions"></canvas></div>
+      <h3>Recovery distributions</h3><div class="chart"><canvas id="chCdf"></canvas></div>
+      <h3>Chemical controls <small>(mean |Shapley contribution|, 25 °C)</small></h3><div class="chart"><canvas id="chControls"></canvas></div>
+    </div>
+  </aside>
+</main>
+<dialog id="cite" aria-labelledby="citeTitle"><form method="dialog"><button class="close">Close</button></form><div id="citeBody"></div></dialog>
+<dialog id="about"><form method="dialog"><button class="close">Close</button></form><div id="aboutBody"></div></dialog>
+<script src="data/build_info.js"></script>
+<script src="data/boundaries.js"></script>
+<script src="data/sites.js"></script>
+<script src="data/sigrid.js"></script>
+<script src="js/core.js"></script>
+<script src="js/map.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/citation.js"></script>
+<script src="js/about.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

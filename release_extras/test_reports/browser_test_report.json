@@ -1,0 +1,166 @@
+{
+ "browser": "159.0.8154.6",
+ "passed": 31,
+ "failed": [],
+ "load_ms": {
+  "folder": 1172,
+  "single": 1510
+ },
+ "tests": [
+  {
+   "test": "portable folder loads from file:// offline",
+   "ok": true,
+   "detail": "1172 ms"
+  },
+  {
+   "test": "no network requests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "site count displayed",
+   "ok": true,
+   "detail": "72,453 of 72,453 sites pass the filters"
+  },
+  {
+   "test": "all 33 layers render or state why they are unavailable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "scenario recomputation (72,453 sites) responsive",
+   "ok": true,
+   "detail": "407 ms incl. debounce"
+  },
+  {
+   "test": "50 % silica removal never lowers central recovery",
+   "ok": true,
+   "detail": "72453/72453"
+  },
+  {
+   "test": "MC probability layer refuses unsupported scenario (removal > 0)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "MC probability layer available at F3, 75 %",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "range filter count equals Python",
+   "ok": true,
+   "detail": "23577 vs 23577"
+  },
+  {
+   "test": "clear-all restores all sites",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "state checkbox filter (WA) equals Python",
+   "ok": true,
+   "detail": "23,388 of 72,453 sites pass the filters"
+  },
+  {
+   "test": "site inspector shows identifier, composition and recovery",
+   "ok": true,
+   "detail": "CSIRO_Continental_Hydrogeochem_2024|EMLV206 (project Giblin)\n      Latitude-28.5"
+  },
+  {
+   "test": "missing values are labelled explicitly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "statistics panel renders with regional table",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "charts render without errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "compare mode: synchronised zoom/pan",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CSV export: all filtered sites, header metadata, units, attribution",
+   "ok": true,
+   "detail": "72453 rows"
+  },
+  {
+   "test": "CSV export carries licence and citation lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "PNG export produced",
+   "ok": true,
+   "detail": "377995 bytes"
+  },
+  {
+   "test": "selected-site export",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "regional summary export",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "scenario export (with citation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "How to cite: software (primary), related work, BibTeX, licence, affiliation",
+   "ok": true,
+   "detail": "How to cite\nIf you use this software or its scientific outputs (maps, exported d"
+  },
+  {
+   "test": "no DOI shown before it is reserved (placeholder instead)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "copy button copies the related-work text",
+   "ok": true,
+   "detail": "Copied to clipboard."
+  },
+  {
+   "test": "copy software citation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "copy BibTeX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "no console errors (portable folder)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "single-file HTML loads offline (dark mode)",
+   "ok": true,
+   "detail": "1510 ms; "
+  },
+  {
+   "test": "About & methodology includes scope, validation numbers and licences",
+   "ok": true,
+   "detail": "\nAustralian Silica Atlas Explorer v1.2.0-rc2 · built 2026-12"
+  },
+  {
+   "test": "About: How to cite, MIT code licence distinct from data licences, independent project with UTAS as affiliation only (no ownership, endorsement or grant claim), creators and acknowledgements",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

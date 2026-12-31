@@ -1,0 +1,55 @@
+{
+ "_doc": "Single source of citation metadata. build/build.py generates CITATION.cff and js/citation.js from this file and refuses to build if the README citation block is stale. The primary, self-contained citation is the version-specific Zenodo SOFTWARE record (software.*). software.doi stays null until the Zenodo DOI is reserved in the draft deposit; never fill it in before reservation. The companion manuscript (article.*) is optional contextual related work only: citing it is not required, and no article DOI or journal is named until the authors confirm them. Creators and ORCIDs were supplied by the corresponding author (2026-12-31); the co-creator's own confirmation is not yet on record (README, Outstanding approvals). See docs/ZENODO_DEPOSIT.md.",
+ "software": {
+  "title": "Australian Silica Atlas Explorer",
+  "date_released": "2026-12-31",
+  "license": "MIT",
+  "authors": [
+   {
+    "given-names": "Morteza",
+    "family-names": "Jamshidi",
+    "orcid": "https://orcid.org/0000-0001-5025-7670",
+    "affiliation": "School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia",
+    "role": "Software developer (design, implementation, data integration, testing and documentation); corresponding author"
+   },
+   {
+    "given-names": "Brian F.",
+    "family-names": "Yates",
+    "orcid": "https://orcid.org/0000-0001-9663-3301",
+    "affiliation": "School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia",
+    "role": "Scholarly supervision and review"
+   }
+  ],
+  "affiliation_statement": "Independent software project of the authors. The University of Tasmania (School of Natural Sciences, Chemistry, Hobart, Australia) is named solely as both authors' academic affiliation; this does not imply ownership or endorsement by the University of Tasmania, and no University of Tasmania grant funded the project.",
+  "doi": null,
+  "doi_placeholder": "[Zenodo DOI pending; reserved DOI to be inserted upon reservation]",
+  "repository": "Zenodo",
+  "_doi_note": "Version-specific Zenodo software record. No DOI has been reserved yet (status: pending). Insert the reserved DOI (10.5281/zenodo.<record>) here, then rebuild.",
+  "url": null,
+  "abstract": "Offline, portable interactive atlas of thermodynamic silica-limited reverse-osmosis water recovery for 72,453 measured Australian groundwater sites (amorphous-silica saturation tier; not kinetic scaling risk).",
+  "keywords": [
+   "silica scaling",
+   "reverse osmosis",
+   "groundwater",
+   "desalination",
+   "Australia",
+   "hydrochemistry",
+   "atlas"
+  ],
+  "copyright": "Copyright (c) 2026 Morteza Jamshidi",
+  "ai_assistance": "Developed with the assistance of Anthropic Claude Code (model Claude Opus 5.5, claude-opus-5-5, for all recorded code and documentation work); the human authors reviewed the code and are responsible for it and for the scientific interpretation. See README, AI-assistance declaration."
+ },
+ "article": {
+  "journal": null,
+  "status": "in-preparation",
+  "title": null,
+  "authors": null,
+  "year": null,
+  "volume": null,
+  "article_number": null,
+  "pages": null,
+  "doi": null,
+  "_note": "Optional contextual related work (companion manuscript in preparation). Not the primary citation and not required for citing the software. Journal, title, authors, year and DOI stay null until the authors confirm them.",
+  "role": "related-work"
+ }
+}
