@@ -24,7 +24,7 @@ When redistributing the data bundle, keep `THIRD_PARTY_AND_DATA_ATTRIBUTION.md` 
 ## 3. Authors, rights and affiliation
 `LICENSE` names the copyright holder: Morteza Jamshidi, the software developer and corresponding author. Brian F. Yates is a co-creator (scholarly supervision and review).
 
-This is an independent software project of the authors. Both authors are affiliated with the **School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia**. The affiliation is stated for identification only: this does **not** claim that the University of Tasmania owns or endorses the software, and no University of Tasmania grant funded the project.
+This is an independent software project of the authors. Both authors are affiliated with the **School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia**. The affiliation is stated for identification only: this does **not** claim that the University of Tasmania owns or endorses the software, and no University of Tasmania grant funded the project.
 
 For users, the MIT License terms in `LICENSE` are the complete terms for the code. There are no further restrictions or permission requirements.
 

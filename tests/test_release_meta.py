@@ -31,7 +31,7 @@ nt = rd("NOTICE.md")
 check("NOTICE: licence scope separates code from third-party data and model outputs",
       "original software code" in nt and "does **not** relicense third-party material" in nt and "CC BY 4.0" in nt)
 check("NOTICE: independent project; University of Tasmania named as affiliation only; no ownership/endorsement or funding claim",
-      "independent software project" in nt and "School of Natural Sciences (Chemistry), University of Tasmania" in nt
+      "independent software project" in nt and "School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia" in nt
       and "does **not** claim that the University of Tasmania owns or endorses" in nt and "no University of Tasmania grant" in nt)
 auth = sw.get("authors", [])
 check("creators: no placeholders; each has a valid ORCID URL; both appear in CITATION.cff",

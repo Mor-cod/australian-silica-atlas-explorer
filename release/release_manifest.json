@@ -3,26 +3,26 @@
  "version": "1.2.0-rc2",
  "license_code": "MIT",
  "license_data": "source licences (THIRD_PARTY_AND_DATA_ATTRIBUTION.md); project model outputs CC BY 4.0",
- "affiliation": "Independent software project of the authors. The University of Tasmania (School of Natural Sciences, Chemistry, Hobart, Australia) is named solely as both authors' academic affiliation; this does not imply ownership or endorsement by the University of Tasmania, and no University of Tasmania grant funded the project.",
- "created_utc": "2026-12-31T22:35:12.756836Z",
+ "affiliation": "Independent software project of the authors. The University of Tasmania (School of Natural Sciences, Chemistry, Hobart, Tasmania, Australia) is named solely as both authors' academic affiliation; this does not imply ownership or endorsement by the University of Tasmania, and no University of Tasmania grant funded the project.",
+ "created_utc": "2026-12-31T22:43:45.158479Z",
  "entry_point": "index.html",
  "single_file": "Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html",
  "n_files": 50,
  "files": [
   {
    "path": "Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html",
-   "bytes": 35563530,
-   "sha256": "f0d2cf3f536a69d86a0c914cf590a907ea96ab37dce6917d7086f4e0a2b1023e"
+   "bytes": 35563847,
+   "sha256": "5098e3ffc19826865f770d3493b1796b0047fe91f6f24c71c6864da6a24d89d4"
   },
   {
    "path": "CHANGELOG.md",
-   "bytes": 7785,
-   "sha256": "ee39916a982e4d28fe25397110c4f0ea8f8a46818b0d53ce77f1676a8c4b5872"
+   "bytes": 7810,
+   "sha256": "9d39ad723c8b17cb1874c2a94fbb7f27cebf43ca1cef3a015bc5eda114b19e96"
   },
   {
    "path": "CITATION.cff",
-   "bytes": 1738,
-   "sha256": "2df1466a72e255e80b187169b354838a3c5bab888d22c181c9ab54229fd5699f"
+   "bytes": 2035,
+   "sha256": "e4bf17f0c3699f5725f57df0a7be4380bc28a22b95a85df7034b7d2caa1fc850"
   },
   {
    "path": "LICENSE",
@@ -31,13 +31,13 @@
   },
   {
    "path": "NOTICE.md",
-   "bytes": 3072,
-   "sha256": "729d6aca3f49b6a96262cffe3e86e625117ad822fa3700b80c0f5e7d0b0c7281"
+   "bytes": 3086,
+   "sha256": "9b4ae2fd4064f17a767fb2d3f1b42c281e32e92be515c8f10989b7e360369b0c"
   },
   {
    "path": "README.md",
-   "bytes": 12604,
-   "sha256": "ba62a73ad540fdf35d7dfbd17537f82729a282df5b0ce61ace47303dc01c0af6"
+   "bytes": 12632,
+   "sha256": "1893b93566ec4c864a17d6ec7900e4a2acc329f74f2451568ae854647441178a"
   },
   {
    "path": "THIRD_PARTY_AND_DATA_ATTRIBUTION.md",
@@ -51,8 +51,8 @@
   },
   {
    "path": "citation.json",
-   "bytes": 3396,
-   "sha256": "c8d4318171faa48a1bb27e95cf3ac43c674e3ab4903a3b57f66b986855102ebe"
+   "bytes": 3703,
+   "sha256": "8bf638e1735709b62adf229f8098ae46f1722e5aac4b381dcf766e920ecaad4c"
   },
   {
    "path": "index.html",
@@ -81,8 +81,8 @@
   },
   {
    "path": "tests/test_release_meta.py",
-   "bytes": 8072,
-   "sha256": "423aed2c9ea7f76e93eeee5a43aef5c867754b36437a06e6a96006c93470ed64"
+   "bytes": 8105,
+   "sha256": "4da24e0e045064cfed1f09f4314f7a51d94c7b974977b5de995169d5a729494d"
   },
   {
    "path": "tests/fixtures/atlas_check.json",
@@ -196,8 +196,8 @@
   },
   {
    "path": "js/citation.js",
-   "bytes": 3638,
-   "sha256": "a2cef91e25c75ddcccdae223fbd870d0330e2e9264405ab3f8438790daac7f6f"
+   "bytes": 3955,
+   "sha256": "5492179094ddd622dca30b561d0a6c67ac4499f502b0d229a5d4283765a5cc87"
   },
   {
    "path": "js/core.js",
@@ -221,8 +221,8 @@
   },
   {
    "path": "docs/USER_GUIDE.md",
-   "bytes": 8795,
-   "sha256": "b59f600d2bf8e1c5a756a312bd66c77ac70e80c9e6f501155848617a6f66dc6d"
+   "bytes": 8816,
+   "sha256": "355e8412f8da4379ba7144b4f699f82431fffe3e4d731534579b79172d532416"
   },
   {
    "path": "data/boundaries.js",
@@ -232,7 +232,7 @@
   {
    "path": "data/build_info.js",
    "bytes": 5674,
-   "sha256": "425fad377b6a4a42e55eae06c21ed2254075a16588e56312218bf1a734438c68"
+   "sha256": "9ff7dadec231dde9e3db15442c5a7d97e6e20b0633e5437399ccf97f43e573b8"
   },
   {
    "path": "data/sigrid.js",

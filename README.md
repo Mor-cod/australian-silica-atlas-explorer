@@ -53,8 +53,8 @@ The application runs offline directly from `file://`, with no installation; all 
 ## Authors and credits
 | Creator | ORCID | Affiliation | Role |
 |---|---|---|---|
-| Morteza Jamshidi (corresponding author) | https://orcid.org/0000-0001-5025-7670 | School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia | software developer: design, implementation, data integration, testing and documentation |
-| Brian F. Yates | https://orcid.org/0000-0001-9663-3301 | School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia | scholarly supervision and review |
+| Morteza Jamshidi (corresponding author) | https://orcid.org/0000-0001-5025-7670 | School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia | software developer: design, implementation, data integration, testing and documentation |
+| Brian F. Yates | https://orcid.org/0000-0001-9663-3301 | School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia | scholarly supervision and review |
 
 This is an independent software project of the authors; the University of Tasmania is their academic affiliation.
 

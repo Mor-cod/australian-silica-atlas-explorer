@@ -1,9 +1,9 @@
 {
  "zip": "Australian_Silica_Atlas_Explorer_v1.2.0-rc2.zip",
- "zip_bytes": 32791430,
- "zip_sha256": "1f10dd619874a7e0965d94355038c3ad75e7941924c81b7d6196220c95bf2ffb",
+ "zip_bytes": 32792037,
+ "zip_sha256": "8902936d051f716b69f5d4d7e702e967013ff3c5e08ff00a67bfade18329998e",
  "single_html": "Australian_Silica_Atlas_Explorer_v1.2.0-rc2_single.html",
- "single_bytes": 35563530,
- "single_sha256": "f0d2cf3f536a69d86a0c914cf590a907ea96ab37dce6917d7086f4e0a2b1023e",
- "manifest": "2026-12-31T22:35:12.756836Z"
+ "single_bytes": 35563847,
+ "single_sha256": "5098e3ffc19826865f770d3493b1796b0047fe91f6f24c71c6864da6a24d89d4",
+ "manifest": "2026-12-31T22:43:45.158479Z"
 }

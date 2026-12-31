@@ -6,7 +6,7 @@ title: "Australian Silica Atlas Explorer"
 version: "1.2.0-rc2"
 date-released: "2026-12-31"
 license: "MIT"
-abstract: "Offline, portable interactive atlas of thermodynamic silica-limited reverse-osmosis water recovery for 72,453 measured Australian groundwater sites (amorphous-silica saturation tier; not kinetic scaling risk)."
+abstract: "Offline, portable interactive atlas that estimates thermodynamic silica-limited reverse-osmosis water recovery, the recovery at which amorphous silica (SiO2(am)) reaches saturation, from measured groundwater chemistry at 72,453 Australian groundwater sites, under selectable temperature and scenario assumptions. Code: MIT License. Bundled third-party data retain their original open licences (CC BY 4.0, CC BY 3.0 AU, CC0 1.0); model outputs computed by the project: CC BY 4.0."
 keywords:
   - "silica scaling"
   - "reverse osmosis"
@@ -19,11 +19,11 @@ authors:
   - family-names: "Jamshidi"
     given-names: "Morteza"
     orcid: "https://orcid.org/0000-0001-5025-7670"
-    affiliation: "School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia"
+    affiliation: "School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia"
   - family-names: "Yates"
     given-names: "Brian F."
     orcid: "https://orcid.org/0000-0001-9663-3301"
-    affiliation: "School of Natural Sciences (Chemistry), University of Tasmania, Hobart, Australia"
+    affiliation: "School of Natural Sciences, Chemistry, University of Tasmania, Hobart, Tasmania 7001, Australia"
 # doi: [Zenodo DOI pending; reserved DOI to be inserted upon reservation]
 references:
   - type: article
